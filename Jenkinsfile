@@ -48,6 +48,7 @@ pipeline {
                 echo "Testing ${env.APP_NAME}"
                 echo "Test VERSION: ${env.VERSION}"
                 echo "Application Version: ${params.APP_VERSION}"
+                echo 'Pipeline code fetched from GitHub'
             }
         }
 
