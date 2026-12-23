@@ -49,6 +49,7 @@ pipeline {
                 echo "Test VERSION: ${env.VERSION}"
                 echo "Application Version: ${params.APP_VERSION}"
                 echo 'Pipeline code fetched from GitHub'
+                echo 'Testing Poll SCM automatic trigger'
             }
         }
 
