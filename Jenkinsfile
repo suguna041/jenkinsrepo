@@ -51,6 +51,8 @@ pipeline {
                 echo 'Pipeline code fetched from GitHub'
                 echo 'Testing Poll SCM automatic trigger'
                 echo 'Testing GitHub webhook trigger'
+                 echo 'Testing GitHub webhook trigger'
+                
             }
         }
 
